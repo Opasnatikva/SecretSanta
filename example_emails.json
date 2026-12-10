@@ -1,0 +1,16 @@
+{
+  "user1@gmail.com": "John",
+  "user2@abv.bg": "Jane",
+  "1": {
+    "couple1.member1@gmail.com": "Mike",
+    "couple1.member2@gmail.com": "Maria"
+  },
+  "2": {
+    "couple2.member1@gmail.com": "Laura",
+    "couple2.member2@gmail.com": "William"
+  },
+  "3": {
+    "couple3.member1@abv.bg": "Jamal",
+    "couple3.member2@mail.bg": "Laquaisha"
+  }
+}
