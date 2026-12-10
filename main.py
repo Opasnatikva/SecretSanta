@@ -10,7 +10,7 @@ from email.message import EmailMessage
 def get_participants_from_json():
     couples = []
     all_participants = {}
-    with open("emails.json", "r") as file:
+    with open("example_emails.json", "r") as file:
         input_data = json.load(file)
         for email, name in input_data.items():
             if type(name) is dict:
